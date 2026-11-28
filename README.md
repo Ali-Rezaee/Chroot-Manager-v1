@@ -46,9 +46,9 @@ This script requires **root access** because it performs operations such as:
 Run the script as root.
 
 ## Usage
+
 chmod +x chroot.sh
 ./chroot.sh
-```
 
 ## Current Limitations
 
