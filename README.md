@@ -48,6 +48,7 @@ Run the script as root.
 ## Usage
 
 chmod +x chroot.sh
+
 ./chroot.sh
 
 ## Current Limitations
