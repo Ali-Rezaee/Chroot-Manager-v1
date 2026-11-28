@@ -1,6 +1,5 @@
 
 
-````markdown
 # Chroot Manager — Version 1
 
 A Bash script for creating and configuring a basic Linux `chroot` environment for a specified user.
@@ -47,8 +46,6 @@ This script requires **root access** because it performs operations such as:
 Run the script as root.
 
 ## Usage
-
-```bash
 chmod +x chroot.sh
 ./chroot.sh
 ```
